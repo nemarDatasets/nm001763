@@ -1,0 +1,7 @@
+{
+  "dataset_name": "Multi-channel Wireless EEG Recordings of Young Adults for Depression Screening based on PHQ-9",
+  "n_subjects": 18,
+  "n_recordings": 31,
+  "recording_hours": 1.322667,
+  "generated_at": "2026-12-15T15:24:30.566916+00:00"
+}

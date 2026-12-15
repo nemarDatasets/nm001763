@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: Multi-channel Wireless EEG Recordings of Young Adults for Depression Screening based on PHQ-9",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "derivative"
+}

@@ -1,0 +1,25 @@
+{
+  "Name": "Multi-channel Wireless EEG Recordings of Young Adults for Depression Screening based on PHQ-9",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "[Unspecified1]",
+    "[Unspecified2]"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.21.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "SourceDatasets": [
+    {
+      "DOI": "10.17632/ct5vrc4k2t.1",
+      "URL": "https://doi.org/10.17632/ct5vrc4k2t.1",
+      "Version": "1.0"
+    }
+  ]
+}

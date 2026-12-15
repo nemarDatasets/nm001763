@@ -1,0 +1,15 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+CH001	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+CH002	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+CH003	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+CH004	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+CH005	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+CH006	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+CH007	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+CH008	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+CH009	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+CH010	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+CH011	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+CH012	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+CH013	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+CH014	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
