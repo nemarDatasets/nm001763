@@ -7,8 +7,19 @@
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "[Unspecified1]": {},
-    "[Unspecified2]": {}
+    "Nazmus Sakib": {
+      "orcid": "0000-0001-7671-9888"
+    },
+    "Md. Tawhid Islam Opu": {},
+    "Jarina Akter": {},
+    "Md. Saiful Islam": {},
+    "Md. Ahsan-Ul Kabir Shawon": {},
+    "Maisha Anjum": {},
+    "Ara Adiba": {},
+    "Tasnuva Faruk": {
+      "orcid": "0000-0001-8737-6868"
+    },
+    "Md Kafiul Islam": {}
   },
   "keywords": [
     {

@@ -2,6 +2,7 @@
   - Split 31 EEG recordings into 31 distinct non-identifying BIDS subject IDs preserving the two source groups (sub-high01..sub-high18 for the 18 high-score participants; sub-ctrl01..sub-ctrl13 for the 13 control participants) and reconciled each recording 1-to-1 with its source participant.
   - Updated participants.tsv, participants.json, README.md, and .nemar/metadata.json to reflect 31 participants (18 high-score, 13 control) and 31 recordings.
   - Replaced the unsupported IRB exemption statement in README.md and added EthicsApprovals in dataset_description.json citing prior approval by the Independent University, Bangladesh IRB from https://doi.org/10.17632/ct5vrc4k2t.1.
+  - Replaced placeholder Authors in dataset_description.json and .nemar/metadata.json with the 9 verified creators from DataCite DOI 10.17632/ct5vrc4k2t.1.
   - Regenerated derivatives/neuralreport/ QC summary and report for all 31 participants.
 
 1.0.0 2026-12-15
