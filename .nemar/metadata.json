@@ -1,10 +1,37 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Multi-channel Wireless EEG Recordings of Young Adults for Depression Screening based on PHQ-9",
+  "description": "Raw multi-channel wireless EEG recordings from 31 young adults, grouped by PHQ-9 depression screening score into a high-score group (n=18) and a control group (n=13). Each participant contributed one recording, for a total of about 1.32 hours of data. The data were converted to BIDS EEG from a Mendeley Data source dataset to support research on EEG-based depression screening.",
+  "methods_description": "Source recordings were converted to BIDS with MNE-BIDS header parsing. Dates were anonymized, and each participant was assigned a distinct non-identifying subject ID that preserves the high-score and control groups.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "[Unspecified1]": {},
     "[Unspecified2]": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Depression",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003863"
+    },
+    {
+      "term": "PHQ-9"
+    },
+    {
+      "term": "wireless EEG"
+    },
+    {
+      "term": "depression screening"
+    },
+    {
+      "term": "young adults"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/ct5vrc4k2t.1",
@@ -22,14 +49,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Multi-channel Wireless EEG Recordings of Young Adults for Depression Screening based on PHQ-9",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "63.57 MB (32 files)"
   ],
@@ -40,41 +64,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "This dataset contains multi-channel wireless EEG recordings from 31 young adults (18 high-score and 13 control participants) collected for depression screening based on PHQ-9 questionnaire scores. It comprises 31 recordings totaling about 1.3 hours, converted to BIDS EEG format from a Mendeley Data deposit. It supports research on EEG-based screening and classification of depressive symptoms.",
-  "methods_description": "Raw recordings were converted to BIDS using MNE-BIDS header parsing, with dates anonymized. Depression status was based on PHQ-9 screening.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Depression",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003863"
-    },
-    {
-      "term": "PHQ-9"
-    },
-    {
-      "term": "wireless EEG"
-    },
-    {
-      "term": "young adults"
-    },
-    {
-      "term": "mental health screening"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Mass Screening",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008403"
-    }
-  ],
-  "source_hash": "2895bef385e9a9bde652734964cbac8840b21445dc1f5c92b55b41c9627dd6f2"
+  "source_hash": "75505b076a4668354e089a7ce0e2f5ad21c4823a69fa26bb76d90c1d93774e3c"
 }
