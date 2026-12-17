@@ -42,7 +42,7 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "This dataset contains multi-channel wireless EEG recordings from 18 young adults collected for depression screening based on PHQ-9 questionnaire scores. It comprises 31 recordings totaling about 1.3 hours, converted to BIDS EEG format from a Mendeley Data deposit. It supports research on EEG-based screening and classification of depressive symptoms.",
+  "description": "This dataset contains multi-channel wireless EEG recordings from 31 young adults (18 high-score and 13 control participants) collected for depression screening based on PHQ-9 questionnaire scores. It comprises 31 recordings totaling about 1.3 hours, converted to BIDS EEG format from a Mendeley Data deposit. It supports research on EEG-based screening and classification of depressive symptoms.",
   "methods_description": "Raw recordings were converted to BIDS using MNE-BIDS header parsing, with dates anonymized. Depression status was based on PHQ-9 screening.",
   "keywords": [
     {

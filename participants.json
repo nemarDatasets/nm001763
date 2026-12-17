@@ -1,6 +1,13 @@
 {
     "participant_id": {
-        "Description": "Unique participant identifier"
+        "Description": "Unique non-identifying participant identifier (sub-high01 to sub-high18 for the high PHQ-9 score group; sub-ctrl01 to sub-ctrl13 for the control group)"
+    },
+    "group": {
+        "Description": "Source screening group reported in the upstream dataset (https://doi.org/10.17632/ct5vrc4k2t.1)",
+        "Levels": {
+            "high_score": "High PHQ-9 score group (18 participants)",
+            "control": "Control group (13 participants)"
+        }
     },
     "age": {
         "Description": "Age of the participant at time of testing",

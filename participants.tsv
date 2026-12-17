@@ -1,19 +1,32 @@
-participant_id	age	sex	handedness	weight	height
-sub-01	n/a	n/a	n/a	n/a	n/a
-sub-02	n/a	n/a	n/a	n/a	n/a
-sub-03	n/a	n/a	n/a	n/a	n/a
-sub-04	n/a	n/a	n/a	n/a	n/a
-sub-05	n/a	n/a	n/a	n/a	n/a
-sub-06	n/a	n/a	n/a	n/a	n/a
-sub-07	n/a	n/a	n/a	n/a	n/a
-sub-08	n/a	n/a	n/a	n/a	n/a
-sub-09	n/a	n/a	n/a	n/a	n/a
-sub-10	n/a	n/a	n/a	n/a	n/a
-sub-11	n/a	n/a	n/a	n/a	n/a
-sub-12	n/a	n/a	n/a	n/a	n/a
-sub-13	n/a	n/a	n/a	n/a	n/a
-sub-14	n/a	n/a	n/a	n/a	n/a
-sub-15	n/a	n/a	n/a	n/a	n/a
-sub-16	n/a	n/a	n/a	n/a	n/a
-sub-17	n/a	n/a	n/a	n/a	n/a
-sub-18	n/a	n/a	n/a	n/a	n/a
+participant_id	group	age	sex	handedness	weight	height
+sub-ctrl01	control	n/a	n/a	n/a	n/a	n/a
+sub-ctrl02	control	n/a	n/a	n/a	n/a	n/a
+sub-ctrl03	control	n/a	n/a	n/a	n/a	n/a
+sub-ctrl04	control	n/a	n/a	n/a	n/a	n/a
+sub-ctrl05	control	n/a	n/a	n/a	n/a	n/a
+sub-ctrl06	control	n/a	n/a	n/a	n/a	n/a
+sub-ctrl07	control	n/a	n/a	n/a	n/a	n/a
+sub-ctrl08	control	n/a	n/a	n/a	n/a	n/a
+sub-ctrl09	control	n/a	n/a	n/a	n/a	n/a
+sub-ctrl10	control	n/a	n/a	n/a	n/a	n/a
+sub-ctrl11	control	n/a	n/a	n/a	n/a	n/a
+sub-ctrl12	control	n/a	n/a	n/a	n/a	n/a
+sub-ctrl13	control	n/a	n/a	n/a	n/a	n/a
+sub-high01	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high02	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high03	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high04	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high05	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high06	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high07	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high08	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high09	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high10	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high11	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high12	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high13	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high14	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high15	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high16	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high17	high_score	n/a	n/a	n/a	n/a	n/a
+sub-high18	high_score	n/a	n/a	n/a	n/a	n/a

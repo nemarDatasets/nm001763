@@ -14,12 +14,15 @@
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "SourceDatasets": [
     {
       "DOI": "10.17632/ct5vrc4k2t.1",
       "URL": "https://doi.org/10.17632/ct5vrc4k2t.1",
       "Version": "1.0"
     }
+  ],
+  "EthicsApprovals": [
+    "Independent University, Bangladesh Institutional Review Board (IRB), as reported in the versioned source dataset (https://doi.org/10.17632/ct5vrc4k2t.1)."
   ]
 }
