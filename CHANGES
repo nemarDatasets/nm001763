@@ -1,3 +1,8 @@
+1.0.2 2026-12-17
+  - Corrected EEG sampling rate from 250 Hz to 128 Hz (38,400 samples = 300.0 s / 5 min per recording, 2.5833 h total) across all 31 BrainVision .vhdr headers (SamplingInterval=7812.5 us), *_eeg.json sidecars (SamplingFrequency=128, RecordingDuration=300.0), and *_channels.tsv files (sampling_frequency=128.0, high_cutoff=64.0).
+  - Updated README.md and .nemar/metadata.json with corrected 128 Hz sampling rate and 2.5833 h total duration.
+  - Regenerated derivatives/neuralreport/ QC summary and report at 128 Hz.
+
 1.0.1 2026-12-17
   - Split 31 EEG recordings into 31 distinct non-identifying BIDS subject IDs preserving the two source groups (sub-high01..sub-high18 for the 18 high-score participants; sub-ctrl01..sub-ctrl13 for the 13 control participants) and reconciled each recording 1-to-1 with its source participant.
   - Updated participants.tsv, participants.json, README.md, and .nemar/metadata.json to reflect 31 participants (18 high-score, 13 control) and 31 recordings.

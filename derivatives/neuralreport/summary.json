@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-17T02:27:53+00:00",
+  "generated_at": "2026-12-17T03:02:24+00:00",
   "dataset_id": "nm001763",
   "dataset_title": "Multi-channel Wireless EEG Recordings of Young Adults for Depression Screening based on PHQ-9",
   "modality": "eeg",
@@ -11,9 +11,9 @@
   "n_subjects": 31,
   "n_recordings": 31,
   "n_recordings_discovered": 31,
-  "recording_hours": 1.322667,
+  "recording_hours": 2.583333,
   "sampling_frequencies_hz": [
-    250.0
+    128.0
   ],
   "channel_counts": {
     "min": 14,
@@ -205,7 +205,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261217T022700Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261217T030108Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -223,30 +223,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "067d8dbfdc207d79",
+      "cache_root": "82a5c826c0a6dff6",
       "complete": true
     },
-    "generated_at": "2026-12-17T02:27:00+00:00",
-    "invocation_id": "c628e2239ddc42a887644a4e8c1a9e64",
+    "generated_at": "2026-12-17T03:01:08+00:00",
+    "invocation_id": "0c7c9e0f5e3247adb07f38c54236afd3",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00021485984325408936,
-        "overview": 0.000657200813293457,
-        "data_volume": 0.0015486031770706177,
-        "study_overview": 6.260115340352058,
-        "sensor3d": 0.0002467036247253418,
-        "events": 0.0103854238986969,
-        "evoked": 4.708766937255859e-06,
-        "decoding": 2.60770320892334e-06,
-        "drop_grid": 2.518296241760254e-06,
-        "encoding": 2.816319465637207e-06,
-        "connectivity": 2.0116567611694336e-06,
-        "config": 0.0077880024909973145,
-        "runtime": 0.00020906329154968262
+        "verdict": 0.00021579861640930176,
+        "overview": 0.0017198622226715088,
+        "data_volume": 0.0030030012130737305,
+        "study_overview": 0.3156314194202423,
+        "sensor3d": 0.00018638372421264648,
+        "events": 0.012239322066307068,
+        "evoked": 3.203749656677246e-06,
+        "decoding": 2.086162567138672e-06,
+        "drop_grid": 2.4139881134033203e-06,
+        "encoding": 1.9669532775878906e-06,
+        "connectivity": 1.9073486328125e-06,
+        "config": 0.005641520023345947,
+        "runtime": 0.0001445859670639038
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -254,7 +254,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-17T02:27:00+00:00",
+      "recorded_at": "2026-12-17T03:01:08+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -262,19 +262,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 22.44235998392105,
-      "accounted_s": 17.772046476602554,
-      "overhead_s": 4.670313507318497,
+      "total_s": 23.58353567123413,
+      "accounted_s": 23.463049083948135,
+      "overhead_s": 0.12048658728599548,
       "phases": {
-        "events loading (Study.run)": 7.687420353293419,
-        "events url map": 0.026752591133117676,
-        "figures build": 0.0028591006994247437,
-        "verdict": 0.00048810243606567383,
-        "report + figures": 10.054526329040527
+        "events loading (Study.run)": 7.831541910767555,
+        "events url map": 0.020266473293304443,
+        "figures build": 0.0029736310243606567,
+        "verdict": 0.00042626261711120605,
+        "report + figures": 15.607840806245804
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T022700Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T030108Z_validation.single.html"
   },
   "failures": []
 }

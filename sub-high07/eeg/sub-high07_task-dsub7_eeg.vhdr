@@ -10,7 +10,7 @@ DataFormat=BINARY
 DataOrientation=MULTIPLEXED
 NumberOfChannels=14
 ; Sampling interval in microseconds
-SamplingInterval=4000.0
+SamplingInterval=7812.5
 
 [Binary Infos]
 BinaryFormat=IEEE_FLOAT_32
