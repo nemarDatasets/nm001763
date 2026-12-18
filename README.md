@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001763-blue)](https://doi.org/10.82901/nemar.nm001763)
+
 # Multi-channel Wireless EEG Recordings of Young Adults for Depression Screening based on PHQ-9
 
 Raw EEG recordings from 31 distinct participants (18 in the high-score group: `sub-high01`–`sub-high18`; 13 in the control group: `sub-ctrl01`–`sub-ctrl13`), 31 recordings total (one 300 s / 5 min recording per participant, 38,400 samples at 128 Hz, 14 EEG channels), 2.5833 hours total, converted to BIDS EEG.
