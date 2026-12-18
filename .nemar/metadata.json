@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multi-channel Wireless EEG Recordings of Young Adults for Depression Screening based on PHQ-9",
-  "description": "Raw multi-channel wireless EEG recordings from 31 young adults, grouped by PHQ-9 depression screening score into a high-score group (n=18) and a control group (n=13). Each participant contributed one 5-minute recording acquired at 128 Hz with 14 EEG channels. The data were converted to BIDS from a Mendeley Data source deposit to support research on EEG-based depression screening.",
-  "methods_description": "One 300 s recording per participant was acquired with a 14-channel wireless EEG system at 128 Hz (38,400 samples). Participants were grouped by PHQ-9 score. Recordings were converted to BIDS with MNE-BIDS, with dates anonymized and non-identifying subject IDs assigned.",
+  "description": "Wireless multi-channel EEG recordings from 31 young adults, grouped by Patient Health Questionnaire-9 (PHQ-9) screening into a high-score group (n=18) and a control group (n=13). Each participant contributed one 5-minute recording at 128 Hz across 14 EEG channels. The dataset supports research on EEG-based depression screening and has been converted to BIDS from the original Mendeley Data deposit.",
+  "methods_description": "One 300 s resting EEG recording per participant was acquired with a 14-channel wireless headset at 128 Hz (38,400 samples). Participants were grouped by PHQ-9 score. Data were converted to BIDS using MNE-BIDS with anonymized dates and new non-identifying subject IDs.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -78,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "1de4af319ccb5403662bba73342c2cda79d5e143e4d0e7d16c69f53bec82ad25"
+  "source_hash": "d6502e6bc0692b57c756a0e9550750afe8a682b6d8f58501e1d9774192533d4b"
 }
